@@ -1,0 +1,21 @@
+{
+  "name": "PC-Free Windows 11",
+  "dockerComposeFile": "compose.yml",
+  "service": "windows",
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": 16,
+    "storage": 32
+  },
+  "forwardPorts": [8006],
+  "portsAttributes": {
+    "8006": {
+      "label": "Windows 11 desktop",
+      "onAutoForward": "openBrowser",
+      "visibility": "private"
+    }
+  },
+  "otherPortsAttributes": {
+    "onAutoForward": "ignore"
+  }
+}
