@@ -78,6 +78,16 @@ The fastest way to get Windows 10 running in your browser:
 
 For local Docker installation, see the complete guide below.
 
+### Run Windows 11 in GitHub Codespaces
+
+This repository includes a Codespaces configuration that starts Windows 11 automatically:
+
+1. Open **Code → Codespaces → Create codespace on main**.
+2. Select a machine with at least 4 CPUs, 16 GB of memory, and 32 GB of storage.
+3. Wait for the Windows 11 installation to finish. Codespaces opens the private port 8006 in your browser.
+
+The first boot downloads Windows and may take several minutes. Windows data is stored in `.devcontainer/windows` and is excluded from Git. The web desktop is available only through the Codespace's private forwarded port. A valid Windows license may be required for your use.
+
 ---
 
 ## Guía Rápida
